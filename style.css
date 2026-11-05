@@ -415,6 +415,18 @@ h2 {
   font-size: 13.5px;
 }
 
+/* 課表數量上限提醒：放在匯入教學最後，琥珀底色與一般說明區隔 */
+.note-warn {
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  border-radius: var(--r-sm);
+  background: color-mix(in oklab, var(--accent) 14%, transparent);
+  border-left: 3px solid var(--accent);
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+
 .privacy { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-3); }
 
 /* ── 配速卡 ──────────────────────────────────────────── */

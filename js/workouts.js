@@ -142,4 +142,26 @@ export const WORKOUTS = [
     { kind: "main", time: 1800, mpOffset: 0 },
     { kind: "open_cd" },
   ]},
+
+  // ─── 輕鬆跑（輕鬆有氧A~B 區間）───
+  // 距離由該份課表 schedule 裡實際出現的輕鬆跑日推導，不手寫。
+  // 放在陣列最後 → 課表清單的「輕鬆跑」卡片排在質量課表之後。
+  { id: "easy_5k", steps: [
+    { kind: "easy", dist: 5000 },
+  ]},
+  { id: "easy_8k", steps: [
+    { kind: "easy", dist: 8000 },
+  ]},
+  { id: "easy_10k", steps: [
+    { kind: "easy", dist: 10000 },
+  ]},
+  { id: "easy_11k", steps: [
+    { kind: "easy", dist: 11000 },
+  ]},
+  { id: "easy_13k", steps: [
+    { kind: "easy", dist: 13000 },
+  ]},
+  { id: "easy_16k", steps: [
+    { kind: "easy", dist: 16000 },
+  ]},
 ];

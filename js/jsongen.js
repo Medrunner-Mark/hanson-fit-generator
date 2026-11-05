@@ -17,6 +17,8 @@ const STEP_TYPE = {
   cd:      { stepTypeId: 2, stepTypeKey: "cooldown" },
   open_cd: { stepTypeId: 2, stepTypeKey: "cooldown" },
   main:    { stepTypeId: 3, stepTypeKey: "interval" },
+  // 輕鬆跑是單一步驟的整份課表，用 interval（Connect 的一般「執行」步驟）
+  easy:    { stepTypeId: 3, stepTypeKey: "interval" },
   jog:     { stepTypeId: 4, stepTypeKey: "recovery" },
 };
 

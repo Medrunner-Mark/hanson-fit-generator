@@ -192,6 +192,11 @@ export const STRINGS = {
   "hint.videoFallback": { zh: '影片無法播放？<a href="{urlYouTube}" target="_blank" rel="noopener">直接在 YouTube 開啟</a>',
                           en: 'Video not playing? <a href="{urlYouTube}" target="_blank" rel="noopener">Open it on YouTube</a>',
                           ja: '動画が再生されない場合は <a href="{urlYouTube}" target="_blank" rel="noopener">YouTube で開く</a>' },
+  // 加入輕鬆跑後課表份數最多 27 份，部分舊錶（Garmin 原廠確認 Fenix 6 系列為 25 份）
+  // 會跳「超過最大課表數」。與其讓人匯到一半才發現，不如先講。
+  "hint.workoutLimit": { zh: "部分較舊的 Garmin 錶最多只能存 25 份課表，匯入時若跳出「超過最大課表數」，可以先刪掉用不到的輕鬆跑——輕鬆跑直接用手錶的一般跑步模式跑也完全沒問題。",
+                         en: "Some older Garmin watches hold only 25 workouts. If you see \"Exceeded maximum number of workouts\", delete the easy runs you don't need — an easy run works just as well in the watch's normal run mode.",
+                         ja: "古い Garmin ウォッチはワークアウトを25件までしか保存できない機種があります。「ワークアウトの最大数を超えました」と表示されたら、使わないジョグを削除してください。ジョグは通常のランモードで走っても問題ありません。" },
   "hint.privacy": { zh: "所有計算與檔案產生都在你的瀏覽器裡完成，不會上傳任何資料。",
                     en: "Everything is calculated and generated in your browser. Nothing is uploaded.",
                     ja: "計算もファイル生成もすべてブラウザ内で完結します。データは一切アップロードされません。" },
@@ -253,6 +258,7 @@ export const STRINGS = {
   "day.label.shakeout": { zh: "{d}K放鬆", en: "{d}K shakeout", ja: "{d}Kジョグ" },
 
   // ── 課表分類與名稱 ─────────────────────────────────────
+  "wk.cat.easy":     { zh: "輕鬆跑", en: "Easy", ja: "ジョグ" },
   "wk.cat.speed":    { zh: "速度跑", en: "Speed", ja: "スピード練習" },
   "wk.cat.strength": { zh: "強化跑", en: "Strength", ja: "ストレングス走" },
   "wk.cat.tempo":    { zh: "節奏跑", en: "Tempo", ja: "テンポ走" },
@@ -293,6 +299,7 @@ export const STRINGS = {
   "wkt.plan.marathon-beginner": { zh: "初全", en: "BegFM", ja: "BegFM" },
   "wkt.plan.half-advanced":     { zh: "進半", en: "AdvHM", ja: "AdvHM" },
   "wkt.plan.half-beginner":     { zh: "初半", en: "BegHM", ja: "BegHM" },
+  "wkt.cat.easy":     { zh: "輕鬆", en: "Easy", ja: "Easy" },
   "wkt.cat.speed":    { zh: "速度", en: "Speed", ja: "Speed" },
   "wkt.cat.strength": { zh: "強化", en: "Strength", ja: "Strength" },
   "wkt.cat.tempo":    { zh: "節奏", en: "Tempo", ja: "Tempo" },
@@ -304,6 +311,7 @@ export const STRINGS = {
   "fit.wu":            { zh: "暖身 恢復跑配速", en: "Warm-up @ recovery pace", ja: "アップ リカバリーペース" },
   "fit.cd":            { zh: "收操 恢復跑配速", en: "Cool-down @ recovery pace", ja: "ダウン リカバリーペース" },
   "fit.jog":           { zh: "組間恢復跑", en: "Jog recovery", ja: "つなぎジョグ" },
+  "fit.easy":          { zh: "輕鬆跑 {from}–{to}/km", en: "Easy {from}–{to}/km", ja: "ジョグ {from}–{to}/km" },
   "fit.openCd":        { zh: "收操", en: "Cool-down", ja: "ダウン" },
   "fit.mpOffset":      { zh: "{label} {pace}/km", en: "{label} {pace}/km", ja: "{label} {pace}/km" },
   // 日文刻意寫「マラソンペース」而非「テンポ」——見檔頭的用語說明

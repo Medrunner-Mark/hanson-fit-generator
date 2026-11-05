@@ -3,6 +3,7 @@
 //   底線之後 → 規格，語言中性（12x400 / 26K / 90min）
 // 例：speed_12x400 → 速度跑 + 12x400 → 「速度跑12x400」
 //     long_26k     → 長跑   + 26K    → 「長跑26K」
+//     easy_10k     → 輕鬆跑 + 10K    → 「輕鬆跑10K」
 //
 // 已驗證：72 份課表中 71 份完全符合這個規則，唯一例外是 prog_90min（見 NAME_OVERRIDE）。
 
@@ -10,6 +11,7 @@ import { t } from "./i18n.js";
 
 // 類型 → id 前綴。describe.js 的 resolveWorkout 需要這個方向。
 export const ID_PREFIX = {
+  easy: "easy_",
   speed: "speed_",
   strength: "str_",
   tempo: "tempo_",

@@ -16,6 +16,11 @@ export function paceRange(step, tier) {
     case "jog":
       // 恢復跑(慢端) ~ 輕鬆有氧A(快端)
       return [tier.recovery, tier.easyA];
+    case "easy":
+      // 輕鬆跑日跑的是完整輕鬆區間：輕鬆有氧A(慢端) ~ 輕鬆有氧B(快端)。
+      // 刻意比 wu/cd/jog 快一階——那三者要壓在恢復跑~A 之間避免恢復跑太快，
+      // 但輕鬆跑日本身就是當天的主課表。與網頁／PDF 的 desc.easy 顯示一致。
+      return [tier.easyA, tier.easyB];
     case "main": {
       if (step.paceKey === "speed") return [tier.fiveK + 5, tier.fiveK - 5]; // 400m配速(=5K配速)±5s
       const center = step.mpOffset !== undefined
@@ -34,6 +39,7 @@ export function stepNotes(step, tier) {
     case "wu": return t("fit.wu");
     case "cd": return t("fit.cd");
     case "jog": return t("fit.jog");
+    case "easy": return t("fit.easy", { from: fmtPace(tier.easyA), to: fmtPace(tier.easyB) });
     case "main":
       if (step.mpOffset !== undefined) {
         const label = step.mpOffset > 0 ? `MP+${step.mpOffset}s` : "MP";
