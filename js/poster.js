@@ -119,7 +119,7 @@ export function buildPoster(plan, tier) {
   ctx.fillStyle = "#ffffff";
   fitText(ctx, t("ui.authorName"), W / 2, footY, titleW, 34, 700);
   ctx.fillStyle = "#7d9db5";
-  fitText(ctx, "medrunner-mark.github.io/hanson-fit-generator", W / 2, footY + 42, titleW, 24, 400);
+  fitText(ctx, "marathon.medrunnermark.com/hanson", W / 2, footY + 42, titleW, 24, 400);
 
   return canvas;
 }

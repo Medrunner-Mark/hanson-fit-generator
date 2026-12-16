@@ -352,7 +352,7 @@ export const STRINGS = {
   "pdf.footNote": { zh: "配速依據《漢森馬拉松訓練法》｜暖身、收操與組間緩跑請用恢復跑配速",
                     en: "Paces follow the Hansons Marathon Method | use recovery pace for warm-ups, cool-downs and jog recoveries",
                     ja: "ペースは『ハンソンズ・マラソンメソッド』に基づきます｜アップ・ダウン・つなぎジョグはリカバリーペースで" },
-  "pdf.brandLine": { zh: "Med日跑者　medrunner-mark.github.io/hanson-fit-generator　{page}/{pages}",
-                     en: "Med日跑者 · medrunner-mark.github.io/hanson-fit-generator · {page}/{pages}",
-                     ja: "Med日跑者　medrunner-mark.github.io/hanson-fit-generator　{page}/{pages}" },
+  "pdf.brandLine": { zh: "Med日跑者　marathon.medrunnermark.com/hanson　{page}/{pages}",
+                     en: "Med日跑者 · marathon.medrunnermark.com/hanson · {page}/{pages}",
+                     ja: "Med日跑者　marathon.medrunnermark.com/hanson　{page}/{pages}" },
 };

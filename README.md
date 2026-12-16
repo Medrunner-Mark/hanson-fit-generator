@@ -4,7 +4,10 @@
 
 由 [Med日跑者](https://www.youtube.com/@Med-runner-Mark) 製作，搭配頻道的漢森課表教學影片使用。
 
-線上使用：<https://medrunner-mark.github.io/hanson-fit-generator/>
+線上使用：<https://marathon.medrunnermark.com/hanson/>
+
+> 同一份內容也在 GitHub Pages 上：<https://medrunner-mark.github.io/hanson-fit-generator/>
+> 兩邊內容相同，canonical 指向 marathon 這個正式站。舊網址流通在外的連結照常開得起來。
 
 > **English / 日本語** — the tool is available in Traditional Chinese, Japanese and English.
 > It picks a language from your browser automatically; use the switcher at the top right to change it,
