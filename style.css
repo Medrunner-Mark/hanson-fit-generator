@@ -114,16 +114,28 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .brand { display: flex; align-items: center; gap: 9px; min-width: 0; }
 
-.brand-mark {
-  width: 30px; height: 30px; flex: none;
-  border-radius: 8px;
-  background: var(--accent);
-  color: #152c3f;
-  font-family: var(--display);
-  font-weight: 900;
-  font-size: 17px;
-  display: flex; align-items: center; justify-content: center;
+/* 左上角＝回首頁。logo 是頻道插圖的頭（白底線稿），所以深淺色模式都看得見 */
+.home-link {
+  display: flex; align-items: center; gap: 8px; flex: none;
+  color: inherit; text-decoration: none;
 }
+.logo-mark {
+  width: 30px; height: 30px; flex: none;
+  border-radius: 50%;
+  background: #fff;
+  display: block;
+  /* 白底圓標在淺色列上邊緣會糊掉，補一圈細框 */
+  box-shadow: 0 0 0 1px var(--line);
+}
+.home-word {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+}
+.home-link:hover .home-word { text-decoration: underline; }
+.brand-sep { width: 1px; height: 19px; background: var(--line); flex: none; }
 
 .brand-text { min-width: 0; display: flex; align-items: baseline; gap: 9px; }
 .brand-title { font-weight: 700; font-size: 18.5px; letter-spacing: -.015em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -821,6 +833,8 @@ footer p { margin: 0; }
   :root { --mbar-h: 72px; }
   .mobilebar { display: flex; }
   .brand-author { display: none; }
+  /* 窄螢幕只留 logo：字樣跟分隔線拿掉，否則頂欄會被擠到換行 */
+  .home-word, .brand-sep { display: none; }
   .lang-full { display: none; }
   .lang-short { display: inline; }
   /* 中文短名（輕鬆／速度／節奏）兩個字剛好，英文的 Strength / Recovery 會撐爆格子 */
