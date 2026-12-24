@@ -419,6 +419,17 @@ h2 {
 
 .step-note { display: block; margin-top: 4px; color: var(--ink-3); font-size: 13.5px; }
 
+/* 每一步上方的示意圖（js/howto-art.js 畫的向量圖） */
+.steps { gap: 22px 18px; }
+.steps li { flex-wrap: wrap; align-content: flex-start; }
+.steps li > span:last-child { flex: 1 1 0; min-width: 0; }
+.step-art { flex: 0 0 100%; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 6px; }
+.step-art:empty { display: none; }
+.step-art svg { display: block; width: 100%; height: auto; max-height: 230px; font-family: var(--sans); }
+@media (min-width: 560px) and (max-width: 1100px) {
+  #tab-json { grid-template-columns: 1fr 1fr; }      /* 四張圖排成兩兩一列 */
+}
+
 .steps code, .hint code {
   background: var(--surface-2);
   border: 1px solid var(--line);

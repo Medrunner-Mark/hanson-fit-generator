@@ -8,6 +8,7 @@ import { t, lang, setLang, resolveLang, applyI18n, checkKeys, htmlLang, complete
 import { dayLabel, describeDay } from "./describe.js";
 import { buildPoster } from "./poster.js";
 import { downloadPdf } from "./pdfgen.js";
+import { renderArt } from "./howto-art.js";
 import { parseRaceDate, scheduleDates, shortDate, isSunday } from "./dates.js";
 
 const $ = id => document.getElementById(id);
@@ -415,6 +416,7 @@ langSwitch.querySelectorAll("button").forEach(btn => {
     setLang(btn.dataset.lang, { persist: true });
     markLangButton();
     applyI18n();
+    renderArt(lang());
     switchPlan();          // 配速卡／課表清單／行事曆全部重繪
     raceDateInput.dispatchEvent(new Event("change"));   // 非週日提示也要換語言
     renderVisitors();      // 非同步抓回來的人次不在重繪路徑上，要另外叫一次
@@ -503,6 +505,7 @@ function renderVisitors() {
 setLang(resolveLang());
 markLangButton();          // 起始選取狀態由實際判定的語言決定，不是 HTML 寫死的那顆
 applyI18n();
+renderArt(lang());
 renderThemeIcon();
 resetGoalToDefault();
 switchPlan();
