@@ -848,6 +848,7 @@ footer p { margin: 0; }
 
 @media (max-width: 480px) {
   .about-card { flex-direction: column; text-align: center; }
+  .about-info { flex: none; }
   .social-links { justify-content: center; }
   footer { justify-content: flex-start; }
 }
