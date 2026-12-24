@@ -131,24 +131,24 @@
   <section class="sec" id="import">
     <div class="sec-head">
       <h2 data-i18n="nx.h2.import">下載完，怎麼進手錶？</h2>
-      <span class="sec-sub" data-i18n="nx.importSub">兩條路，挑一條就好</span>
+      <span class="sec-sub" data-i18n="nx.importSub">兩條路，挑一條就好。想在手機上看到課表、排進行事曆，請選 JSON</span>
     </div>
     <div class="card card-flush">
       <div class="tabs" id="import-tabs" role="tablist">
         <button class="tab active" data-tab="fit" role="tab" aria-selected="true" aria-controls="tab-fit">
           <span class="tab-title" data-i18n="nx.tab.fit">要接電腦，使用 FIT 檔</span>
-          <span class="tab-sub" data-i18n="nx.tab.fitSub">要 USB 線，一次全部匯入</span>
+          <span class="tab-sub" data-i18n="nx.tab.fitSub">一次全部匯入，課表只會在手錶裡</span>
         </button>
         <button class="tab" data-tab="json" role="tab" aria-selected="false" aria-controls="tab-json">
-          <span class="tab-title" data-i18n="nx.tab.json">不接電腦，使用 JSON 檔配合 Garmin Connect</span>
-          <span class="tab-sub" data-i18n="nx.tab.jsonSub">裝瀏覽器外掛，一次一個檔案匯入</span>
+          <span class="tab-title" data-i18n="nx.tab.json">不用接線，使用 JSON 檔配合 Garmin Connect</span>
+          <span class="tab-sub" data-i18n="nx.tab.jsonSub">一次匯入一份，手機和手錶都看得到</span>
         </button>
       </div>
       <div class="tab-body">
         <ol class="steps" id="tab-fit" role="tabpanel">
           <li><span class="step-n">1</span><span data-i18n="howto.fit.1">用Garmin充電線把 Garmin 手錶接上電腦。</span></li>
           <li><span class="step-n">2</span><span data-i18n-html="howto.fit.2">把下載的 .fit 檔案全部複製到手錶的 <code>GARMIN/Workouts</code> 資料夾。</span></li>
-          <li><span class="step-n">3</span><span data-i18n-html="nx.howtoFit3">拔線，手錶上到「訓練 → 訓練課表」就能看到匯入的課表。<span class="step-note">手錶上只是「有這份課表」；要把它排到哪一天，仍要在手機 App 或電腦的 Garmin Connect 行事曆上安排。</span></span></li>
+          <li><span class="step-n">3</span><span data-i18n-html="nx.howtoFit3">拔線，手錶上到「訓練 → 訓練課表」就能看到匯入的課表。<span class="step-note">用這個方法，課表只會在手錶裡，手機和電腦的 Garmin Connect 都看不到，這是正常的。要跑的時候，直接在手錶上點開那份課表。想在 Connect 看到或排進行事曆，請改用 JSON 檔。</span></span></li>
         </ol>
         <ol class="steps" id="tab-json" role="tabpanel" hidden>
           <li><span class="step-n">1</span><span data-i18n-html="howto.json.1">安裝瀏覽器外掛 <a href="https://chromewebstore.google.com/detail/share-your-garmin-connect/kdpolhnlnkengkmfncjdbfdehglepmff" target="_blank" rel="noopener">Share your Garmin Connect workout</a>（第三方開源外掛）。</span></li>
