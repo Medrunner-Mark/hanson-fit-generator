@@ -483,6 +483,17 @@ $("poster-btn").addEventListener("click", () => {
 // 頁尾外顯造訪人次（GoatCounter 公開計數 JSON；抓不到就靜默不顯示）。
 // 人次數字存起來另外重繪：它是非同步抓回來的，不在 switchPlan() 的重繪路徑上，
 // 只在載入時寫一次的話，切換語言後會留下上一個語言的句子。
+//
+// 只加總漢森課表自己的頁面（2026-12-25 起）。不能讀整個帳號的 TOTAL：首頁、日誌、丹尼爾斯、
+// 軟體下載站都共用這個 GoatCounter，TOTAL 還包含每次下載，會比實際造訪人次多。
+// 正式站是 /hanson/（canonical 去掉了 ?lang=）；GitHub 備援站的 canonical 是別的網域，所以連 ?lang= 一起記。
+const VISIT_PAGES = [
+  "/hanson/",
+  "/hanson-fit-generator/",
+  "/hanson-fit-generator/?lang=en",
+  "/hanson-fit-generator/?lang=ja",
+  "/hanson-fit-generator/?lang=zh",
+];
 let visitorCount = 0;
 function renderVisitors() {
   const el = $("visitor-count");
@@ -492,10 +503,13 @@ function renderVisitors() {
 
 (async () => {
   try {
-    const r = await fetch("https://medrunner.goatcounter.com/counter/TOTAL.json");
-    if (!r.ok) return;
-    const d = await r.json();
-    const n = Number(String(d.count).replace(/[^\d]/g, ""));
+    const counts = await Promise.all(VISIT_PAGES.map(async (page) => {
+      const r = await fetch(`https://medrunner.goatcounter.com/counter/${encodeURIComponent(page)}.json`);
+      if (r.status === 404) return 0;                        // 還沒有人看過的頁
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);        // 少一頁數字就偏低，寧可不顯示
+      return Number(String((await r.json()).count).replace(/[^\d]/g, ""));   // 千分位是空白字元
+    }));
+    const n = counts.reduce((sum, c) => sum + c, 0);
     if (n > 0) { visitorCount = n; renderVisitors(); }
   } catch (e) { /* 靜默失敗 */ }
 })();
